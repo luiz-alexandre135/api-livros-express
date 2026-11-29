@@ -1,0 +1,16 @@
+# Dependências
+node_modules/
+
+# Banco de dados gerado pela aplicação
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs e arquivos do sistema
+npm-debug.log*
+*.log
+.env
+.DS_Store
+Thumbs.db
